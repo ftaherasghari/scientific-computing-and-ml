@@ -3,9 +3,10 @@
 This repository collects selected course and side projects in scientific computing,
 numerical methods, and basic machine learning.
 
-Fatemeh Taherasghari
+Fatemeh Taherasghari  
 Visiting Researcher, ICASU (UIUC)  
 ORCID: https://orcid.org/0000-0001-6557-3481
+
 
 ---
 

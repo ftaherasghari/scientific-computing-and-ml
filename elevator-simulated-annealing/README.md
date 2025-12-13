@@ -12,3 +12,7 @@ Course project: optimize an elevator stop order to reduce total travel distance 
 ```bash
 python elevator_unlimited_capacity.py
 python elevator_capacity_one.py
+
+
+
+The PDFs are the original course submission (report_elevator + code_elevator).

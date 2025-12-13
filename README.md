@@ -10,14 +10,8 @@ numerical methods, and basic machine learning.
 
 ## Projects
 
-- **[Elevator Traffic Optimization with MCMC](./elevator-traffic-optimization-mcmc/)**
-  Toy model of elevator motion in a high-rise building, using Markov Chain Monte Carlo (Metropolis–Hastings) to explore strategies that reduce average waiting time.
+- **[Elevator Traffic Optimization (Simulated Annealing / Monte Carlo)](./elevator-simulated-annealing/)**
+  Toy model of elevator motion in a high-rise building, exploring simple stochastic optimization strategies to reduce average waiting time.
 
-- **[Face Recognition with Classical Computer Vision](./face-recognition-classical-cv/)**
-  Pipeline using HaarCascade-style detection and HOG-like features (or similar) for face detection and recognition.
-
-- **[Handwritten Mathematical Symbol Classifier](./handwritten-math-symbols-classification/)**
-  CNN-based classifier for handwritten math symbols with preprocessing (inversion/cropping) and a prototype “equation reader” that segments symbols and reconstructs predicted sequences.
-  *(Report/code not public; summary only.)*
-
-Additional projects will be added gradually. Each project has its own folder with a short README and (when available) code or notebooks.
+- **Face Recognition with Classical Computer Vision** *(coming soon)*
+- **Handwritten Mathematical Symbol Classifier** *(coming soon; summary-only)*

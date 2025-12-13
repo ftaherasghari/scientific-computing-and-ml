@@ -5,22 +5,19 @@ numerical methods, and basic machine learning.
 
 **Name:** Fatemeh Taherasghari  
 **Affiliation:** Illinois Center for Advanced Studies of the Universe (ICASU), UIUC  
-**ORCID:** https://orcid.org/0000-0001-6557-3481  
-
+**ORCID:** [0000-0001-6557-3481](https://orcid.org/0000-0001-6557-3481)
 ---
 
 ## Projects
 
-- **Elevator Traffic Optimization with MCMC**  
-  Toy model of elevator motion in a high-rise building, using Markov Chain Monte Carlo
-  (Metropolis–Hastings) to explore strategies that reduce average waiting time.
+- **[Elevator Traffic Optimization with MCMC](./elevator-traffic-optimization-mcmc/)**
+  Toy model of elevator motion in a high-rise building, using Markov Chain Monte Carlo (Metropolis–Hastings) to explore strategies that reduce average waiting time.
 
-- **Face Recognition with Classical Computer Vision**  
-  Pipeline using HaarCascade-style detection and HOG-like features (or similar) for
-  face detection and recognition.
+- **[Face Recognition with Classical Computer Vision](./face-recognition-classical-cv/)**
+  Pipeline using HaarCascade-style detection and HOG-like features (or similar) for face detection and recognition.
 
-- **Handwritten Mathematical Symbol Classifier**  
-  Simple classifier for handwritten math symbols using basic feature extraction and ML.
+- **[Handwritten Mathematical Symbol Classifier](./handwritten-math-symbols-classification/)**
+  CNN-based classifier for handwritten math symbols with preprocessing (inversion/cropping) and a prototype “equation reader” that segments symbols and reconstructs predicted sequences.
+  *(Report/code not public; summary only.)*
 
-Additional projects will be added gradually. Each project will have its own folder with a short
-README, main code or notebooks, and (when appropriate) a PDF report.
+Additional projects will be added gradually. Each project has its own folder with a short README and (when available) code or notebooks.

@@ -9,7 +9,7 @@ numerical methods, and basic machine learning.
 
 ---
 
-## Projects (current and planned)
+## Projects
 
 - **Elevator Traffic Optimization with MCMC**  
   Toy model of elevator motion in a high-rise building, using Markov Chain Monte Carlo

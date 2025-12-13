@@ -15,3 +15,5 @@ numerical methods, and basic machine learning.
 
 - **Face Recognition with Classical Computer Vision** *(coming soon)*
 - **Handwritten Mathematical Symbol Classifier** *(coming soon; summary-only)*
+
+Additional projects will be added gradually. Each project will have its own folder with a short README and (when appropriate) code/notebooks and a short write-up or report link.

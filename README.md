@@ -20,6 +20,7 @@ ORCID: https://orcid.org/0000-0001-6557-3481
 - **[Handwritten Mathematical Symbol Classifier](./handwritten-math-symbols-classification/)**
   CNN-based classifier summary + prototype equation reader (summary only; code/report not public).
   
-- **Face Recognition with Classical Computer Vision** *(coming soon)*
+- **[Face Recognition with Classical Computer Vision](./face-recognition-classical-cv/)**
 
+  
 Additional projects will be added gradually. Each project will have its own folder with a short README and (when appropriate) code/notebooks and a short write-up or report link.
